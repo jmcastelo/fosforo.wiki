@@ -6,11 +6,11 @@ On these pages you will find information related to **fósforo** and its origina
 
 ## What is video feedback?
 
-Imagine you had a video camera and a television, connected in such a way that the television displays what the camera is capturing. If you pointed the camera directly to the television, what would the television display? Actually you would have created a video feedback loop. Depending on parameters like the camera zoom, brightness or contrast, different kind of images would result. For instance, you could see a television containing a smaller television, containing in turn another television, and so on...
+Imagine you had a video camera and a television, connected in such a way that the television displays what the camera is capturing. If you pointed the camera directly to the television, what would the television display? Actually you would have created a video feedback loop. Depending on parameters like the camera zoom, brightness or contrast, different kinds of images would result. For instance, you could see a television containing a smaller television, containing in turn another television, and so on...
 
 ## What is **fósforo**?
 
-It is an interactive tool to simulate video feedback. It does not restrict itself to two image processing elements (camera and television), but tries to be more flexible by giving the user the possibility to select image operations and connect them as the user wants. An operation can be thought of as a kind of image filter, which processes an input image and produces a modified output image. These operations are represented by _nodes_ of a _graph_. The connections are represented by the _edges_ of the graph and are unidirectional. Multiple inputs and outputs to a node are possible, and loops can be formed as well.
+It is an interactive tool to simulate video feedback. It does not restrict itself to two image processing elements (camera and television), but tries to be more flexible by giving the user the possibility to add image operations on a canvas and connect them as the user wants. An operation can be thought of as a kind of image filter, usually characterized by several parameters, which processes an input image and produces a modified output image. These operations are represented by _nodes_ of a _graph_. The connections are represented by the _edges_ of the graph and are unidirectional. Multiple inputs and outputs to a node are possible, and loops can be formed as well. Special _seed_ nodes provide input from images or video so that there is initial material to be processed.
 
 ## Features
 
