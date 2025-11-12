@@ -19,7 +19,7 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 * A predefined collection comes bundled with **fósforo**.
 * They can be edited (with a bit of GLSL knowledge).
 * New operations can be created from scratch (GLSL knowledge again desirable).
-* Can be added, inserted, replaced, copied and pasted.
+* Can be added, inserted and replaced.
 * An operation is represented on the canvas by a node (an operation widget).
 * Nodes can be connected between each other, forming any kind of topology.
 
@@ -47,6 +47,22 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 * Detect and connect video input devices.
 * Detect and connect MIDI controllers.
 
+### Computations and plots
+
+* Represent each pixel's (R,G,B) color coordinates in a 3D space in real time for all pixels.
+* Plot trajectories in this 3D color space of selected pixels.
+
+## Future features
+
+### To do
+
+* Copy and paste image operation nodes.
+* Compute and represent magnitudes to evaluate spatial and temporal complexity of images.
+    * Information entropy: both spatial and temporal.
+    * Gradient entropy: to quantify spatial pattern complexity.
+    * Edge content.
+    * See references below.
+
 # Current state of the project
 
 **Fósforo** is yet in a premature alpha version, so it is being actively developed. You are encouraged to try it! At the moment you must clone its repository or download it, and compile it yourself to be able to play with it. Pre-compiled binaries ready to be run will be released in the future.
@@ -57,7 +73,16 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 
 # Bibliography and links
 
-"Gödel, Escher, Bach: an Eternal Golden Braid", Douglas R. Hofstadter.
+Books:
+
+* "Gödel, Escher, Bach: an Eternal Golden Braid", Douglas R. Hofstadter.
+
+References:
+
+* "Entropy of an image", [StackExchange, 2016](https://stats.stackexchange.com/questions/235270/entropy-of-an-image)
+* "Reflections on Shannon Information: In search of a natural information-entropy for images", [Larkin, 2016](https://arxiv.org/abs/1609.01117v1)
+* "Dude, everyone wants pattern analysis tools (DEWPAT): Tools for measuring visual pattern complexity from digital images", [Sanderson et al., 2025](https://doi.org/10.1111/2041-210X.70048)
+* "Gradient Entropy (GradEn): The Two-dimensional Version of Slope Entropy for Image Analysis", [Jiang and Shang, 2025](https://arxiv.org/abs/2502.18516v2)
 
 # License
 
