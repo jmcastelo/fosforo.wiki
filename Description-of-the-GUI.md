@@ -27,9 +27,15 @@ The top toolbar has, from left to right, the following buttons and their actions
 
 ### Display options
 
+![Display options](images/gui/display_options.png)
+
 ### Recording options
 
+![Capture options](images/gui/recording_options.png)
+
 ### MIDI controller
+
+![MIDI controller](images/gui/midi_controller.png)
 
 ## Canvas
 
