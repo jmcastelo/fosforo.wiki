@@ -6,7 +6,11 @@
 
 The control window contains a top toolbar, a central canvas and a bottom status bar.
 
+![Control window](images/gui/control_window.png)
+
 ### Toolbar
+
+![Toolbar](images/gui/toolbar.png)
 
 The top toolbar has, from left to right, the following buttons and their actions:
 
@@ -22,8 +26,6 @@ The top toolbar has, from left to right, the following buttons and their actions
 - Show MIDI input devices and options.
 - Toggle overlay on output display window.
 - Show information about **fósforo**.
-
-![Control window](images/gui/control_window.png)
 
 ### Canvas
 
