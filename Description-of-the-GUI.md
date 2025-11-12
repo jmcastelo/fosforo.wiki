@@ -1,14 +1,12 @@
-# Description of the GUI
-
 **Fósforo** provides two windows: one to setup, configure and control the system, and another to display the output image.
 
-## Control window
+# Control window
 
-The control window contains a top toolbar, a central canvas and a bottom status bar.
+The control window contains a top toolbar, a central canvas and a bottom status bar. The toolbar enables access to several options widgets.
 
 ![Control window](images/gui/control_window.png)
 
-### Toolbar
+## Toolbar
 
 ![Toolbar](images/gui/toolbar.png)
 
@@ -27,10 +25,16 @@ The top toolbar has, from left to right, the following buttons and their actions
 - Toggle overlay on output display window.
 - Show information about **fósforo**.
 
-### Canvas
+### Display options
+
+### Recording options
+
+### MIDI controller
+
+## Canvas
 
 The central canvas provides a space to add, move and connect image operation nodes. You can move around the canvas with the left button of the mouse and zoom in and out with its wheel.
 
-### Status bar
+## Status bar
 
 The bottom status bar displays the frame number, the number of frames per second (FPS) and the milliseconds per frame (mSPF). This information gets updated once per second.
