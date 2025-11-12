@@ -1,4 +1,4 @@
-![fosforo logo](https://github.com/jmcastelo/fosforo/blob/master/icons/logo.png)
+![fosforo logo](images/logo.png)
 
 # Welcome to the **fósforo** wiki!
 
