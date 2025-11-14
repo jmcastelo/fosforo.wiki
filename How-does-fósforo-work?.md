@@ -1,5 +1,3 @@
-![Fosforo logo](images/logos/fosforo_double_spiral.png)
-
 # How does **fósforo** work?
 
 ## The flow: loops, edges and predges
