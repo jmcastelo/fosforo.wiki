@@ -1,3 +1,5 @@
+![Fosforo logo](images/logo/fosforo_double_spiral.png)
+
 **Fósforo** provides two windows: one to setup, configure and control the system, and another to display the output image.
 
 # Control window
