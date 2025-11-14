@@ -95,4 +95,4 @@ This software is open source and available under the GPLv3 License.
 
 ***
 
-![Fosforo logo](images/logos/fosforo_double_spiral.png)
+![Fosforo logo](images/logos/fosforo_neon.png)
