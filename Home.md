@@ -1,4 +1,4 @@
-![Fosforo logo](images/logo.png)
+![Fosforo logo](images/logos/fosforo_double_spiral.png)
 
 # Welcome to the **fósforo** wiki!
 
