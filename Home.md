@@ -92,3 +92,7 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 # License
 
 This software is open source and available under the GPLv3 License.
+
+***
+
+![Fosforo logo](images/logos/fosforo_double_spiral.png)
