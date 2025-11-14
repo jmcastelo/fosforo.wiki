@@ -73,16 +73,21 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 
 # Bibliography and links
 
-Books:
+## Books
 
 * "Gödel, Escher, Bach: an Eternal Golden Braid", Douglas R. Hofstadter.
 
-References:
+## References
 
 * "Entropy of an image", [StackExchange, 2016](https://stats.stackexchange.com/questions/235270/entropy-of-an-image)
 * "Reflections on Shannon Information: In search of a natural information-entropy for images", [Larkin, 2016](https://arxiv.org/abs/1609.01117v1)
 * "Dude, everyone wants pattern analysis tools (DEWPAT): Tools for measuring visual pattern complexity from digital images", [Sanderson et al., 2025](https://doi.org/10.1111/2041-210X.70048)
 * "Gradient Entropy (GradEn): The Two-dimensional Version of Slope Entropy for Image Analysis", [Jiang and Shang, 2025](https://arxiv.org/abs/2502.18516v2)
+
+## Links
+
+* [The Light Herder](https://www.thelightherder.com/)
+* [Softology](https://softology.pro/videofeedback/videofeedback.htm)
 
 # License
 
