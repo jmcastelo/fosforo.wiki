@@ -19,7 +19,7 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 * A predefined collection comes bundled with **fósforo**.
 * They can be edited (with a bit of GLSL knowledge).
 * New operations can be created from scratch (GLSL knowledge again desirable).
-* Can be added, inserted and replaced.
+* Can be added, removed, inserted, replaced, copied and pasted.
 * An operation is represented on the canvas by a node (an operation widget).
 * Nodes can be connected between each other, forming any kind of topology.
 
@@ -50,13 +50,18 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 ### Computations and plots
 
 * Represent each pixel's (R,G,B) color coordinates in a 3D space in real time for all pixels.
-* Plot trajectories in this 3D color space of selected pixels.
+* Plot trajectories of selected pixels in this 3D color space.
 
 ## Future features
 
 ### To do
 
-* Copy and paste image operation nodes.
+* Display new RGB plots and visualizations.
+    * "3D RGB Height plot": show image on the Z=0 plane and over each pixel with coordinates $(x,y,0)$, plot its RGB components as points $(x,y,R(x,y))$, $(x,y,G(x,y))$ and $(x,y,B(x,y))$.
+    * "Finite-differences plot": both 1st and 2nd order differences of each component for all pixels.
+    * "Phase-space plot": represent on a plane $(R_i(x,y), R_i(x,y) - R_{i-1}(x,y))$, and for G and B components too.
+    * "Nearest-neighbors plot": for selected image pixels, join RGB vector with its nearest neighbor RGB points.
+    * Visualizations: "polar-fan" (with variable inner radius), "temporal fade-out".
 * Compute and represent magnitudes to evaluate spatial and temporal complexity of images.
     * Information entropy: both spatial and temporal.
     * Gradient entropy: to quantify spatial pattern complexity.
@@ -75,14 +80,17 @@ It is an interactive tool to simulate video feedback. It does not restrict itsel
 
 ## Books
 
-* "Gödel, Escher, Bach: an Eternal Golden Braid", Douglas R. Hofstadter.
+* "Gödel, Escher, Bach: an Eternal Golden Braid", [Douglas R. Hofstadter](https://en.wikipedia.org/wiki/Douglas_Hofstadter)
 
 ## References
 
 * "Entropy of an image", [StackExchange, 2016](https://stats.stackexchange.com/questions/235270/entropy-of-an-image)
 * "Reflections on Shannon Information: In search of a natural information-entropy for images", [Larkin, 2016](https://arxiv.org/abs/1609.01117v1)
+* "Slope Entropy: A New Time Series Complexity Estimator Based on Both Symbolic Patterns and Amplitude Information", [Cuesta-Frau, 2021](http://dx.doi.org/10.3390/e21121167)
+* "Deep Learning and Entropy-Based Texture Features for Color Image Classification", [Lhermitte et al, 2022](https://doi.org/10.3390/e24111577)
 * "Dude, everyone wants pattern analysis tools (DEWPAT): Tools for measuring visual pattern complexity from digital images", [Sanderson et al., 2025](https://doi.org/10.1111/2041-210X.70048)
 * "Gradient Entropy (GradEn): The Two-dimensional Version of Slope Entropy for Image Analysis", [Jiang and Shang, 2025](https://arxiv.org/abs/2502.18516v2)
+* "Enhancing Classification Results of Slope Entropy Using Downsampling Schemes", [Moltó-Gallego et al, 2025](https://doi.org/10.3390/axioms14110797)
 
 ## Links
 
